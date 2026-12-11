@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+librosa
+soundfile
+numpy
+onnxruntime
+huggingface_hub
+matplotlib
